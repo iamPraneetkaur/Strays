@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Strays</string>
+    <string name="title_activity_report">ReportActivity</string>
+    <string name="title_activity_cases">CasesActivity</string>
+    <string name="title_activity_detail">DetailActivity</string>
+    <string name="title_activity_thank_you">ThankYouActivity</string>
+</resources>
